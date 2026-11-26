@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "serve": "vue-cli-service serve",
-    "dev": "vue-cli-service build --watch --mode development --dest ../../web/dist",
-    "build": "vue-cli-service build --dest ../../web/dist",
+    "dev": "vue-cli-service build --watch --mode development --dest dist",
+    "build": "vue-cli-service build --dest dist",
     "test:unit": "vue-cli-service test:unit",
     "lint": "vue-cli-service lint --max-warnings=0 --mode production"
   },
